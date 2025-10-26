@@ -1,0 +1,32 @@
+{
+  "name": "hackmtyapp-backend",
+  "version": "1.0.0",
+  "description": "Backend API para HackMTY App - Drawer Productivity Management System",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "build": "echo 'No build step required'"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.57.4",
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "helmet": "^7.1.0",
+    "express-rate-limit": "^7.1.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "keywords": [
+    "hackmty",
+    "airline",
+    "productivity",
+    "drawer",
+    "management"
+  ],
+  "author": "HackMTY Team",
+  "license": "MIT"
+}
